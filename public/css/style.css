@@ -1,0 +1,135 @@
+body {
+    font-family: Arial;
+    background-color: #FAE3C6;
+    padding: 20px;
+}
+
+h1 {
+    color: white;
+    background-color: #F564A9;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: white;
+    background-color: #F564A9;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    font-weight: bold;
+    color: #333;
+}
+
+input {
+    padding: 12px;
+    width: 250px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 14px;
+    background-color: #fdf5fc;
+}
+
+input:focus {
+    outline: none;
+    border-color: #533B4D;
+    box-shadow: 0 0 5px rgba(241, 131, 219, 0.5);
+}
+
+button {
+    padding: 12px 30px;
+    background-color: #533B4D;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+button:hover {
+    background-color: #F564A9;
+}
+
+/* Tombol Hapus merah (hanya di dalam tabel) */
+td button {
+    background-color: #dc3545;
+}
+
+td button:hover {
+    background-color: #c82333;
+}
+
+/* Link biasa (+ Tambah Kamar, Batal): tanpa kotak, tulisan pink */
+a {
+    color: #F564A9;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #533B4D;
+    text-decoration: underline;
+}
+
+/* Link Edit di dalam tabel: berbentuk kotak */
+td a {
+    display: inline-block;
+    background-color: #F564A9;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 5px;
+    font-size: 14px;
+    vertical-align: middle;
+    transition: background-color 0.3s ease;
+}
+
+td a:hover {
+    background-color: #533B4D;
+    color: white;
+    text-decoration: none;
+}
+
+/* Tabel dengan sudut melengkung */
+table {
+    background-color: white;
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid #aaa;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background-color: #F4AABD;
+    color: white;
+    padding: 12px 15px;
+    border: none;
+    border-right: 1px solid #aaa;
+    border-bottom: 1px solid #aaa;
+}
+
+td {
+    padding: 12px 15px;
+    border: none;
+    border-right: 1px solid #aaa;
+    border-bottom: 1px solid #aaa;
+}
+
+th:last-child,
+td:last-child {
+    border-right: none;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+tr:nth-child(even) td {
+    background-color: #fdf5fc;
+}

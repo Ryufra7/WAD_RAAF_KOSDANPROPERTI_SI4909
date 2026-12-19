@@ -2,7 +2,7 @@
 
 namespace Database\Seeders;
 
-use App\Models\Penghuni;
+use App\Models\penghuni;
 use Illuminate\Database\Seeder;
 
 class PenghuniSeeder extends Seeder

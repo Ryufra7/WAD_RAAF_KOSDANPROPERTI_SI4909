@@ -33,3 +33,8 @@ Route::middleware('auth')->group(function () {
         Route::resource('penghuni', PenghuniController::class)->except(['index', 'show']);
     });
 });
+
+// Endpoint API publik (JSON tanpa login)
+Route::get('/api/penghuni', function () {
+    return Penghuni::all();
+});
